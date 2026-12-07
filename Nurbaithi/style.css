@@ -8,7 +8,7 @@ body {
 
 .main-header {
     width: 100%;
-    background-color: rgb(126, 28, 61);
+    background-color: rgb(6, 72, 116);
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -73,7 +73,7 @@ body {
 .form-section h3 {
     margin-top: 0;
     margin-bottom: 20px;
-    color: rgb(126, 28, 61);
+    color: rgb(6, 72, 116);
 }
 
 .form-container {
@@ -133,7 +133,7 @@ body {
 .card-box h3 {
     margin-top: 0;
     margin-bottom: 15px;
-    color: rgb(126, 28, 61);
+    color: rgb(6, 72, 116);
 }
 
 .card-box table {
@@ -149,7 +149,7 @@ body {
 
 .gallery-title {
     text-align: center;
-    color: rgb(126, 28, 61);
+    color: rgb(6, 72, 116);
     margin-bottom: 30px;
     font-size: 24px;
     font-weight: bold;
@@ -228,7 +228,7 @@ body {
 }
 
 .footer-copyright {
-    border-top: 1px solid #800f2f;
+    border-top: 1px solid #0f2480;
     padding: 6px;
     text-align: center;
     color: #ffb6c1;
