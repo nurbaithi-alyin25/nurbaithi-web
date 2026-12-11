@@ -1,0 +1,341 @@
+/* Pengaturan Dasar */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background-color: rgb(250, 205, 231);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 65px;
+    color: #333333;
+}
+
+/* Header */
+.main-header {
+    width: 100%;
+    background-color: #dd82a2;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    min-height: 65px;
+}
+
+.header-container h2 {
+    color: white;
+    margin: 0;
+    font-size: 22px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #333333;
+}
+
+/* Welcome */
+.welcome {
+    text-align: center;
+    padding: 115px 20px 35px;
+}
+
+.welcome h1 {
+    color: rgb(221, 125, 170);
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* Kontainer Utama */
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 0 auto 30px;
+}
+
+/* Kotak Konten */
+.content-box {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    scroll-margin-top: 85px;
+}
+
+.content-box h2 {
+    color: #C9829B;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #C9829B;
+    padding-bottom: 10px;
+}
+
+/* About Me */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.about-content img {
+    width: 160px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.about-text h3 {
+    margin-top: 0;
+    color: #333333;
+}
+
+.about-text p {
+    line-height: 1.6;
+}
+
+/* Skills dan Experience */
+.content-box ul {
+    padding-left: 22px;
+    line-height: 2;
+}
+
+.content-box li {
+    margin-bottom: 5px;
+}
+
+/* Gallery */
+.gallery-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+.gallery-content figure {
+    width: 160px;
+    margin: 0;
+    text-align: center;
+}
+
+.gallery-content img {
+    display: block;
+    width: 160px;
+    height: 200px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery-content figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333333;
+    text-align: center;
+}
+
+/* Contact */
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.form-table tr,
+.form-table td {
+    border: none;
+    padding: 8px 8px 8px 0;
+    vertical-align: top;
+}
+
+.form-table td:first-child {
+    width: 90px;
+}
+
+.form-table input,
+.form-table textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.form-table textarea {
+    resize: vertical;
+}
+
+.form-table input:focus,
+.form-table textarea:focus {
+    outline: none;
+    border-color: #C9829B;
+}
+
+.form-table button {
+    background-color: #C9829B;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.form-table button:hover {
+    background-color: #B76E88;
+}
+
+/* Footer */
+.main-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: 48px;
+    padding: 8px 3.5%;
+    background-color: #C9829B;
+    border-top: 1px solid #B76E88;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    z-index: 1000;
+}
+
+.footer-icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-icons svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+}
+
+.footer-icons a:hover {
+    opacity: 0.75;
+}
+
+.main-footer p {
+    margin: 0;
+    color: white;
+    font-size: 11px;
+    text-align: right;
+}
+
+/* Tampilan Tablet dan HP */
+@media screen and (max-width: 650px) {
+    .header-container {
+        width: 94%;
+        flex-direction: column;
+        justify-content: center;
+        padding: 10px 0;
+        gap: 10px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .welcome {
+        padding-top: 145px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .about-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about-content img {
+        width: 140px;
+        height: 170px;
+    }
+
+    .content-box {
+        padding: 18px;
+    }
+
+    .main-footer {
+        padding: 8px 4%;
+    }
+
+    .footer-icons {
+        gap: 10px;
+    }
+
+    .main-footer p {
+        font-size: 10px;
+    }
+}
+
+/* Tampilan HP Kecil */
+@media screen and (max-width: 380px) {
+    nav {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .form-table td:first-child {
+        width: 65px;
+    }
+
+    .main-footer p {
+        font-size: 9px;
+    }
+}
+Displaying style.css.
